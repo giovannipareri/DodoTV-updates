@@ -4,22 +4,23 @@
   "channel": "stable",
   "updaterApi": 1,
   "enabled": true,
-  "sequence": 1796406697,
-  "issuedAt": "2026-12-04T17:51:37.321Z",
-  "expiresAt": "2027-01-03T17:51:37.321Z",
+  "sequence": 1796407096,
+  "issuedAt": "2026-12-04T17:58:16.904Z",
+  "expiresAt": "2027-01-03T17:58:16.904Z",
   "apps": [],
   "adapters": [
     {
       "id": "dodo-http",
-      "version": "1796406697",
+      "version": "1796407096",
       "apiVersion": 1,
       "platforms": [
         "android",
-        "tizen"
+        "tizen",
+        "webos"
       ],
       "minNodeMajor": 4,
       "maxNodeMajor": 24,
-      "url": "https://github.com/giovannipareri/DodoTV-updates/releases/download/adapters-1796406697/1796406697.json",
+      "url": "https://github.com/giovannipareri/DodoTV-updates/releases/download/adapters-1796407096/1796407096.json",
       "size": 43951,
       "sha256": "a7ec9baec55fc4739bd9bdbb2e080d0b606d3fa2135898027b8815b1475d6752"
     }
